@@ -9,6 +9,4 @@ public class test03 {
     info2 bb;
     test02 cc;
 
-
-    //testttttttttttttttttttttttttttt
 }
